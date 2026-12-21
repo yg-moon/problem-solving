@@ -1,15 +1,11 @@
 # 목표
-## 기본
-- [ ] LeetCode 75
-    - 시작: YY-MM-DD
-    - 완료: YY-MM-DD
+- 겹치는게 많아서, 총 200문제 정도
+## NeetCode
+- [ ] Blind 75
+- [ ] NeetCode 150
+## LeetCode
 - [ ] Top Interview 150
 - [ ] Top 100 Liked
-- [ ] SQL 50
-## 유료
-- [ ] Premium Algo 100
-- [ ] Advanced SQL 50
-- [ ] 기업별 기출문제 (Amazon, Google, Apple)
 
 # 중요
 ## 결정한 사항
@@ -63,7 +59,7 @@
 - 난이도: Easy / Medium / Hard
 - 분류: 
 
-- 이력: 성공 / 부분 / 실패 (YY-MM-DD) (재시도는 → 로 이어 쓴다)
+- 이력: 성공 / 부분 / 실패 (재시도는 → 로 이어 쓴다)
 - 원인: 지식 / 발상 / 구현
 
 - 요약: (단서) → (접근)
