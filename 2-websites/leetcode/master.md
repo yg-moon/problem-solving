@@ -16,7 +16,7 @@
 - LeetCode: 진도 관리
   - `Retry`(다시 풀 것): 다음날 백지에서 풀어 성공하면 뺀다
   - `Archive: Well-known`(암기할 대표 유형)
-  - `Archive: Difficult`(보관할 고난도)
+  - `Archive: Insight`(구현은 할 만한데 접근을 못 떠올린 문제)
 
 # 팁
 ## 푸는 절차
